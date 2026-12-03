@@ -18,7 +18,7 @@ Gem::Specification.new do |spec|
 
   spec.add_dependency 'omniauth-oauth2', '>= 1.6'
   spec.add_dependency 'rest-client', '~> 2.1'
-  spec.add_dependency 'addressable', '~> 2.9.0'
+  spec.add_dependency 'addressable', '~> 2.10'
   spec.add_dependency 'cgi', '>= 0.5', '< 0.6'
 
   spec.add_development_dependency 'bundler'
